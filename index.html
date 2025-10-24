@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/java-brands-solid-full.svg" alt="логотип"
+        width="300px">
+        <h1> Джеймс Гослинг</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#articles">Мои статьи</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>Введение</h2>
+            <a download="" href="images/gosling.jpg">
+                <img width="250px" src="images/gosling.jpg" alt="James Gosling">
+            </a>
+            <p>Джеймс Гослинг  — канадский информатик, программист; автор объектно-ориентированного и кросс-платформенного языка программирования Java. Кроме того, является создателем оконной системы NeWS, Gosling Emacs, а также был одним из разработчиков Star Seven. </p>
+            <p>"Люди думают о безопасности как о существительном, о чем-то, что вы покупаете. На самом деле это такое же абстрактное понятие, как и счастье" и "Я ненавижу искать такие баги. Всё зависит от того, с чем тебе комфортно жить"</p>
+        </section>
+        <section id="articles">
+            <h2>Мои статьи</h2>
+            <ol>
+                <li><a href="article1.html">Биография Джеймса Гослинга</a></li>
+                <li><a href="article2.html">Основные достижения/изобретения</a></li>
+                <li><a href="article3.html">Интересные факты</a></li>
+                <li><a href="article4.html">Цитатник Джеймса Гослинга</a></li>
+                <li id="termini"><a href="article5.html">Список терминов</a></li>
+
+            </ol>
+        </section>
+    </main>
+    <section id="achievements">
+      <h2>Ключевые достижения Джеймса Гослинга</h2>
+     <table class="table-example">
+        <caption>Хронология основных достижений</caption>
+        <thead>
+            <tr>
+                <th>Год</th>
+                <th>Проект</th>
+                <th>Технология</th>
+                <th>Вклад</th>
+            </tr>
+        </thead>
+        
+
+        <tbody>
+            
+            <tr>
+                <td>1984</td>
+                <td>Sun Microsystems</td>
+                <td>NeWS</td>
+                <td>Разработка оконной системы</td>
+            </tr>
+            <tr>
+                <td>1991</td>
+                <td>Green Project</td>
+                <td>Oak</td>
+                <td>Создание языка Oak (предшественник Java)</td>
+            </tr>
+            <tr>
+                <td>1995</td>
+                <td>Java</td>
+                <td>Java 1.0</td>
+                <td>Официальный релиз языка Java</td>
+            </tr>
+            <tr>
+                <td>1996</td>
+                <td>Java Development</td>
+                <td>JDK 1.0</td>
+                <td>Первый комплект разработки Java</td>
+            </tr>
+            <tr>
+                <td>2000</td>
+                <td>Java Community</td>
+                <td>JCP</td>
+                <td>Участие в Java Community Process</td>
+            </tr>
+        </tbody>
+    </table>
+<form id="contact-form">
+        <div class="form__item">
+            <label for="topic">Тема обращения:</label><br>
+            <select id="topic" name="topic" required>
+                <option value="">Выберите тему</option>
+                <option value="question">Вопрос по содержанию</option>
+                <option value="suggestion">Предложение по улучшению</option>
+                <option value="cooperation">Сотрудничество</option>
+                <option value="other">Другое</option>
+            </select>
+        </div>
+        
+        <div class="form__item">
+            <label for="name">Ваше имя:</label><br>
+            <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+        </div>
+        
+        <div class="form__item">
+            <label for="email">Ваш E-mail:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+        </div>
+        
+        <div class="form__item">
+            <label for="phone">Ваш телефон:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (XXX) XXX-XX-XX">
+        </div>
+               
+        <div class="form__item">
+            <label for="message">Текст сообщения:</label><br>
+            <textarea id="message" name="message" placeholder="Введите ваше сообщение..." required></textarea>
+        </div>
+        
+        <div class="form__item">
+            <input type="checkbox" id="agreement" name="agreement" required>
+            <label for="agreement">Согласен с политикой конфиденциальности</label>
+        </div>
+        
+        <div class="form__item">
+            <input type="submit" value="Отправить">
+        </div>
+    </form>
+    <footer>
+        <p id="myname">&copy; Никонов Данила, 2025г. </p>
+        <p><a href="mailto:nik.dan1506@gmail.com">nik.dan1506@gmail.com</a></p>
+        <p><a href="tel: 8(951)812-14-70">8(951)812-14-70</a></p>
+        <a target="_blank" href="https://vk.com/snulaa">
+            <img src="images/vk-brands-solid-full.svg" alt="vk" width="50px">
+        </a>
+        <a target="_blank" href="@stupidsell">
+            <img src="images/telegram-brands-solid-full.svg" alt="tg" width="50px">
+        </a>
+        <a target="_blank" href="https://github.com/nikonovdan">
+            <img src="images/github-brands-solid-full.svg" alt="github" width="50px">
+        </a>
+
+    </footer>
+
+
+</body>
+
+</html>

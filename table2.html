@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="achievements">
+    <h2>Ключевые достижения Джеймса Гослинга</h2>
+    <table class="scientists-table">
+        <caption>Хронология основных достижений в карьере</caption>
+        <thead>
+            <tr>
+                <th>Год</th>
+                <th>Проект</th>
+                <th>Технология</th>
+                <th>Вклад</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1984</td>
+                <td>Sun Microsystems</td>
+                <td>NeWS</td>
+                <td>Разработка оконной системы</td>
+            </tr>
+            <tr>
+                <td>1991</td>
+                <td>Green Project</td>
+                <td>Oak</td>
+                <td>Создание языка Oak (предшественник Java)</td>
+            </tr>
+            <tr>
+                <td>1995</td>
+                <td>Java</td>
+                <td>Java 1.0</td>
+                <td>Официальный релиз языка Java</td>
+            </tr>
+            <tr>
+                <td>1996</td>
+                <td>Java Development</td>
+                <td>JDK 1.0</td>
+                <td>Первый комплект разработки Java</td>
+            </tr>
+            <tr>
+                <td>2000</td>
+                <td>Java Community</td>
+                <td>JCP</td>
+                <td>Участие в Java Community Process</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            
+            <tr>
+                <td colspan="4">* Java стала одним из самых популярных языков программирования в мире</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<section id="feedback">
+    <h2>Обратная связь</h2>
+    <form id="contact-form">
+        <div class="form__item">
+            <label for="topic">Тема обращения:</label><br>
+            <select id="topic" name="topic" required>
+                <option value="">Выберите тему</option>
+                <option value="question">Вопрос по содержанию</option>
+                <option value="suggestion">Предложение по улучшению</option>
+                <option value="cooperation">Сотрудничество</option>
+                <option value="other">Другое</option>
+            </select>
+        </div>
+        
+        <div class="form__item">
+            <label for="name">Ваше имя:</label><br>
+            <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+        </div>
+        
+        <div class="form__item">
+            <label for="email">Ваш E-mail:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+        </div>
+        
+        <div class="form__item">
+            <label for="phone">Ваш телефон:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (XXX) XXX-XX-XX">
+        </div>
+               
+        <div class="form__item">
+            <label for="message">Текст сообщения:</label><br>
+            <textarea id="message" name="message" placeholder="Введите ваше сообщение..." required></textarea>
+        </div>
+        
+        <div class="form__item">
+            <input type="checkbox" id="agreement" name="agreement" required>
+            <label for="agreement">Согласен с политикой конфиденциальности</label>
+        </div>
+        
+        <div class="form__item">
+            <input type="submit" value="Отправить">
+        </div>
+    </form>
+</section>
+</body>
+</html>
